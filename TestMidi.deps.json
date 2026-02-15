@@ -10,6 +10,7 @@
       "TestMidi/1.0.0": {
         "dependencies": {
           "Melanchall.DryWetMidi": "8.0.3",
+          "MidiLibrary": "1.0.0",
           "runtimepack.Microsoft.NETCore.App.Runtime.win-x86": "8.0.11"
         },
         "runtime": {
@@ -743,6 +744,17 @@
             "fileVersion": "8.0.3.0"
           }
         }
+      },
+      "MidiLibrary/1.0.0": {
+        "dependencies": {
+          "Melanchall.DryWetMidi": "8.0.3"
+        },
+        "runtime": {
+          "MidiLibrary.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
       }
     }
   },
@@ -763,6 +775,11 @@
       "sha512": "sha512-U+Ubol4MhieY2xgZGqcI8H2F/4HWzWKq8/WPHd1SXS7WXaHyEWMnj56vtxKOJFM5FLbj+NOUny5+X2KAzI0YUg==",
       "path": "melanchall.drywetmidi/8.0.3",
       "hashPath": "melanchall.drywetmidi.8.0.3.nupkg.sha512"
+    },
+    "MidiLibrary/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
     }
   },
   "runtimes": {
